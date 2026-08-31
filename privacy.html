@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — YouTube Hub</title>
+<style>
+  body { max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem;
+         font: 16px/1.6 system-ui, -apple-system, sans-serif; color: #1a1a1a; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: .9rem; }
+  code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e5e5e5; color: #666; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">YouTube Hub &middot; Last updated: August 31, 2026</p>
+
+<p>YouTube Hub is a self-hosted application operated by a single individual for
+their own use. It has no other users, no accounts, and no sign-up. This policy
+describes how it handles data obtained through Google APIs.</p>
+
+<h2>Data accessed</h2>
+<p>With the operator's authorization, the application requests these read-only
+scopes:</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/youtube.readonly</code></li>
+  <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></li>
+</ul>
+<p>These permit reading channel metadata, video metadata, public comments, and
+analytics reports for the operator's own channel. They do not permit creating,
+modifying, or deleting any content.</p>
+
+<h2>How data is used</h2>
+<p>Data retrieved from the YouTube APIs is returned to the operator's own
+software running on their own hardware, so they can review the performance of
+their own channel. It is used for no other purpose.</p>
+
+<h2>Storage and retention</h2>
+<p>The application stores an OAuth refresh token on the operator's own machine
+in order to maintain authorization without repeated sign-in. API responses are
+held in memory in a short-lived cache and are not written to any database.
+No data is retained after the process stops, apart from that token.</p>
+
+<h2>Sharing</h2>
+<p>No data is sold, shared, transferred, or disclosed to any third party. The
+application makes no outbound requests other than to Google's own API
+endpoints. There are no analytics, trackers, advertising, or logging services
+of any kind.</p>
+
+<h2>Other users' data</h2>
+<p>The application accesses no other person's Google account. Aggregate,
+anonymized viewer statistics supplied by the YouTube Analytics API — such as
+country and age-range distributions — are provided by Google in a form that
+does not identify individuals, and are neither de-anonymized nor combined with
+any other data source.</p>
+
+<h2>Revoking access</h2>
+<p>The operator may revoke this application's access at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+which immediately invalidates the stored token.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>Use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google
+API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:scotthiggins47@gmail.com">scotthiggins47@gmail.com</a></p>
+
+<footer><a href="./index.html">&larr; YouTube Hub</a></footer>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Hub</title>
+<style>
+  body { max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem;
+         font: 16px/1.6 system-ui, -apple-system, sans-serif; color: #1a1a1a; }
+  h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  .sub { color: #666; margin-top: 0; }
+  code { background: #f4f4f4; padding: .1rem .3rem; border-radius: 3px; font-size: .9em; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e5e5e5; color: #666; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<h1>YouTube Hub</h1>
+<p class="sub">A private analytics tool for a single YouTube channel.</p>
+
+<p>YouTube Hub is a self-hosted utility that reads statistics for one YouTube
+channel — its owner's — and makes them available to that owner's own software.
+It is not a product, not a service, and has no users other than its operator.</p>
+
+<h2>What it does</h2>
+<p>It calls the YouTube Data API and the YouTube Analytics API with read-only
+credentials and returns the results as JSON: view counts, watch time, audience
+retention, traffic sources, and search terms for the operator's own videos.</p>
+
+<h2>Permissions it requests</h2>
+<ul>
+  <li><code>youtube.readonly</code> — read channel and video metadata</li>
+  <li><code>yt-analytics.readonly</code> — read analytics reports for the channel</li>
+</ul>
+<p>Both are read-only. The application cannot upload, edit, publish, or delete
+anything on the connected account.</p>
+
+<footer>
+  <a href="./privacy.html">Privacy Policy</a> &middot;
+  Contact: <a href="mailto:scotthiggins47@gmail.com">scotthiggins47@gmail.com</a>
+</footer>
+
+</body>
+</html>
